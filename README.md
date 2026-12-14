@@ -7,4 +7,7 @@ The blocks in this notebook are independent yet complementary.
 Enjoy using it, and feel free to share any feedback or suggestions with us!
 
 
-Motasem Alrahabi
+## Licence
+MIT © 2026 Motasem Alrahabi
+
+
